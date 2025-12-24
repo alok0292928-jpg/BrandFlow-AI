@@ -1,0 +1,7 @@
+{
+  "name": "BrandFlow AI",
+  "description": "An autonomous personal branding engine for founders and professionals, featuring voice cloning, viral engineering, and AI-powered visual generation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
